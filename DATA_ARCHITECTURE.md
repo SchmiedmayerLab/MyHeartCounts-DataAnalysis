@@ -1,6 +1,16 @@
+<!--
+
+This source file is part of the MyHeartCounts Data Analysis open-source project
+
+SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+
+SPDX-License-Identifier: MIT
+
+-->
+
 # Firebase Data Architecture
 
-This document describes the data architecture for the MyHeartCounts 4.0 application as implemented in the [MyHeartCounts-Firebase](https://github.com/StanfordBDHG/MyHeartCounts-Firebase) backend.
+This document describes the data architecture for the MyHeartCounts 4.0 application as implemented in the [MyHeartCounts-Firebase](https://github.com/SchmiedmayerLab/MyHeartCounts-Firebase) backend.
 
 ## Overview
 
@@ -252,7 +262,7 @@ The `devices` collection can be queried across all users using Firestore collect
 
 ## Related Resources
 
-- [MyHeartCounts-Firebase Repository](https://github.com/StanfordBDHG/MyHeartCounts-Firebase)
+- [MyHeartCounts-Firebase Repository](https://github.com/SchmiedmayerLab/MyHeartCounts-Firebase)
 - [FHIR R4 Observation](https://www.hl7.org/fhir/observation.html)
 - [FHIR R4 QuestionnaireResponse](https://www.hl7.org/fhir/questionnaireresponse.html)
 - [Apple HealthKit Documentation](https://developer.apple.com/documentation/healthkit)

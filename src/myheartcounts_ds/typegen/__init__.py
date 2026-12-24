@@ -1,3 +1,11 @@
+#
+# This source file is part of the MyHeartCounts Data Analysis open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
 """Type generation subpackage for dynamic enum discovery.
 
 This package provides tools to discover observation types from the
