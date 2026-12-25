@@ -8,21 +8,21 @@
 
 version: 2
 multi-ecosystem-groups:
-  weekly-dependencies:
+  monthly-dependencies:
     schedule:
-      interval: "weekly"
+      interval: "monthly"
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     patterns: ["*"]
-    multi-ecosystem-group: "weekly-dependencies"
+    multi-ecosystem-group: "monthly-dependencies"
     cooldown:
       default-days: 7
       exclude: ["SchmiedmayerLab/*"]
   - package-ecosystem: "uv"
     directory: "/"
     patterns: ["*"]
-    multi-ecosystem-group: "weekly-dependencies"
+    multi-ecosystem-group: "monthly-dependencies"
     cooldown:
       default-days: 7
     # pandas 3 and plotly 7 can change analysis results and figures, so major versions are updated by hand.
