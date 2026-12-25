@@ -1,0 +1,13 @@
+version = 1
+
+[[annotations]]
+path = [
+    "notebooks/firestore_reader.ipynb",
+    "notebooks/historic_hk_data_client_demo.ipynb",
+    "notebooks/live_data_client_demo.ipynb",
+    "scripts/.gitkeep",
+    "src/myheartcounts_ds/typegen/generated_types.py",
+    "uv.lock",
+]
+SPDX-FileCopyrightText = "2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)"
+SPDX-License-Identifier = "MIT"

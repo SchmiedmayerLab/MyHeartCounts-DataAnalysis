@@ -1,14 +1,22 @@
+#
+# This source file is part of the MyHeartCounts Data Analysis open-source project
+#
+# SPDX-FileCopyrightText: 2026 Schmiedmayer Lab and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
 [project]
 name = "myheartcounts-ds"
 version = "0.1.0"
 description = "Data science package for MyHeartCounts 4.0 Data."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11.5"
 dependencies = [
     "google-cloud-firestore>=2.0.0",
     "google-cloud-storage>=2.0.0",
-    "pandas>=2.0.0",
-    "plotly>=5.0.0",
+    "pandas>=2.0.0,<3",
+    "plotly>=5.0.0,<7",
     "zstandard>=0.21.0",
     "jupyter>=1.0.0",
     "ipykernel>=6.0.0",
@@ -18,9 +26,10 @@ dependencies = [
 mhc-ds = "myheartcounts_ds.cli:main"
 
 [tool.uv]
+exclude-newer = "7 days"
 dev-dependencies = [
     "ruff>=0.1.0",
-    "mypy>=1.0.0",
+    "mypy>=1.0.0,<2",
     "pytest>=7.0.0",
     "nbstripout>=0.9.0",
 ]
@@ -53,7 +62,7 @@ ignore = [
 known-first-party = ["myheartcounts_ds"]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 warn_return_any = true
 warn_unused_configs = true
 disallow_untyped_defs = true
